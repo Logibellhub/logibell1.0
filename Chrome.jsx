@@ -186,6 +186,8 @@
     ],
   };
 
+  const TEAM_LOGIN_URL = "https://logibell-crm.vercel.app/login";
+
   function Footer({ navigate }) {
     const link = (l) => (e) => { e.preventDefault(); navigate(l.page, l.anchor); };
     return (
@@ -231,9 +233,13 @@
           <div style={{ height: 1, background: "var(--navy-700)", margin: "40px 0 24px" }} />
           <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", gap: 16, flexWrap: "wrap", fontFamily: "var(--font-sans)", fontSize: 13, color: "var(--on-navy-faint)" }}>
             <span>© 2026 LogiBell LLC. Carrier-focused operations support.</span>
-            <span style={{ display: "flex", gap: 20 }}>
+            <span style={{ display: "flex", gap: 20, alignItems: "center", flexWrap: "wrap" }}>
               <a href="#/privacy" onClick={(e) => { e.preventDefault(); navigate("privacy"); }} style={{ color: "var(--on-navy-faint)", textDecoration: "none" }}>Privacy</a>
               <a href="#/terms" onClick={(e) => { e.preventDefault(); navigate("terms"); }} style={{ color: "var(--on-navy-faint)", textDecoration: "none" }}>Terms</a>
+              {/* Staff sign-in to the LogiBell CRM. Swap to https://crm.logibell.com once that address is set up. */}
+              <a href={TEAM_LOGIN_URL} className="lb-team-login" aria-label="Team login (LogiBell staff)" style={{ display: "inline-flex", alignItems: "center", gap: 6, padding: "3px 10px", border: "1px solid var(--navy-700)", borderRadius: 999, color: "var(--on-navy-soft)", textDecoration: "none", transition: "border-color var(--dur-base), color var(--dur-base)" }}>
+                <Icon name="lock" size={13} /> Team login
+              </a>
             </span>
           </div>
         </div>
