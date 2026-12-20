@@ -87,7 +87,7 @@
   }
 
   // ---- Fallback PricingCard ----
-  function FPricingCard({ name, rate, rateUnit = "flat dispatch fee", description, features = [], badge, featured, ctaLabel = "Ring the LogiBell", onCta }) {
+  function FPricingCard({ name, rate, rateUnit = "dispatch fee per load", description, features = [], badge, featured, ctaLabel = "Ring the LogiBell", onCta }) {
     const dark = featured;
     const Check = () => React.createElement("svg", { viewBox: "0 0 24 24", width: 18, height: 18, fill: "none", stroke: dark ? "var(--gold-500)" : "var(--navy-800)", strokeWidth: 2.4, strokeLinecap: "round", strokeLinejoin: "round", style: { flex: "none", marginTop: 1 } }, React.createElement("path", { d: "M20 6 9 17l-5-5" }));
     const Btn = window.DS.Button;

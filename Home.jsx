@@ -128,7 +128,7 @@
               {updated}
               <span className="lb-lane-hint" style={{ color: "var(--on-navy-faint)" }}>· Tap a lane to get started</span>
             </span>
-            <span style={{ fontFamily: "var(--font-mono)", fontSize: 13.5, color: "var(--gold-500)", fontWeight: 600 }}>Flat fee · Semi 6% · Box 6–8%</span>
+            <span style={{ fontFamily: "var(--font-mono)", fontSize: 13.5, color: "var(--gold-500)", fontWeight: 600 }}>Semi 6% · Box / Hotshot 6–8% · No setup fees</span>
           </div>
         </Card>
       </div>
@@ -313,9 +313,9 @@
               <Icon name="users" size={26} color="var(--gold-500)" />
             </span>
             <div>
-              <h2 style={{ fontFamily: "var(--font-display)", fontSize: 24, fontWeight: 700, color: "#fff", margin: "0 0 8px", letterSpacing: "-0.3px" }}>Refer a carrier, get rewarded.</h2>
+              <h2 style={{ fontFamily: "var(--font-display)", fontSize: 24, fontWeight: 700, color: "#fff", margin: "0 0 8px", letterSpacing: "-0.3px" }}>Refer a carrier, earn $200.</h2>
               <p style={{ fontFamily: "var(--font-sans)", fontSize: 15.5, lineHeight: 1.6, color: "var(--on-navy-soft)", margin: 0 }}>
-                Know another carrier who could use LogiBell? Refer them — when they come on board, you're rewarded for the connection.
+                Know another carrier who could use LogiBell? Refer them. When they complete their first month of dispatch with us, we'll send you a $200 thank-you.
               </p>
             </div>
           </div>

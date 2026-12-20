@@ -14,7 +14,7 @@
             <Icon name="tag" size={15} color="var(--gold-500)" />
             <span><strong style={{ color: "#fff", fontWeight: 600 }}>Published dispatch pricing</strong></span>
           </span>
-          <span style={{ color: "var(--on-navy-soft)" }}>Semi&nbsp;<strong style={{ color: "var(--gold-500)" }}>6%</strong>&nbsp;· Box / Hotshot&nbsp;<strong style={{ color: "var(--gold-500)" }}>6–8%</strong></span>
+          <span style={{ color: "var(--on-navy-soft)" }}>Semi&nbsp;<strong style={{ color: "var(--gold-500)" }}>6%</strong>&nbsp;· Box / Hotshot / Sprinter&nbsp;<strong style={{ color: "var(--gold-500)" }}>6–8%</strong></span>
           <span className="lb-announce-detail" style={{ color: "var(--on-navy-faint)", display: "inline-flex", alignItems: "center", gap: 6 }}><Icon name="check" size={14} color="var(--success)" />No setup fees · No monthly minimums</span>
         </div>
       </div>
@@ -186,7 +186,7 @@
     ],
   };
 
-  const TEAM_LOGIN_URL = "https://logibell-crm.vercel.app/login";
+  const TEAM_LOGIN_URL = "https://crm.logibell.com/login";
 
   function Footer({ navigate }) {
     const link = (l) => (e) => { e.preventDefault(); navigate(l.page, l.anchor); };
@@ -236,7 +236,7 @@
             <span style={{ display: "flex", gap: 20, alignItems: "center", flexWrap: "wrap" }}>
               <a href="#/privacy" onClick={(e) => { e.preventDefault(); navigate("privacy"); }} style={{ color: "var(--on-navy-faint)", textDecoration: "none" }}>Privacy</a>
               <a href="#/terms" onClick={(e) => { e.preventDefault(); navigate("terms"); }} style={{ color: "var(--on-navy-faint)", textDecoration: "none" }}>Terms</a>
-              {/* Staff sign-in to the LogiBell CRM. Swap to https://crm.logibell.com once that address is set up. */}
+              {/* Staff sign-in to the LogiBell CRM. */}
               <a href={TEAM_LOGIN_URL} className="lb-team-login" aria-label="Team login (LogiBell staff)" style={{ display: "inline-flex", alignItems: "center", gap: 6, padding: "3px 10px", border: "1px solid var(--navy-700)", borderRadius: 999, color: "var(--on-navy-soft)", textDecoration: "none", transition: "border-color var(--dur-base), color var(--dur-base)" }}>
                 <Icon name="lock" size={13} /> Team login
               </a>

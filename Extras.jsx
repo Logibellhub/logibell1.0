@@ -207,11 +207,23 @@
     },
     {
       q: "What does it cost?",
-      a: "Pricing is published. Semi trucks are a 6% flat dispatch fee; box trucks, hotshots, and sprinters are 6–8% based on equipment and service needs. No setup fees and no monthly minimums — your exact rate is confirmed at onboarding.",
+      a: "Pricing is published. Semi trucks are a 6% dispatch fee per load; box trucks, hotshots, and sprinters are 6–8% based on equipment and service needs. No setup fees and no monthly minimums — your exact rate is confirmed at onboarding.",
     },
     {
       q: "Do you work with new authorities?",
-      a: "Yes — it's one of our core strengths. The Special Treatment Program gives newer authorities structured early-stage support: first-load strategy, broker-readiness guidance, rate education, compliance guidance, and insurance setup support during the first months on the road.",
+      a: "Yes. We work with carriers of every size and authority age. Newer authorities can join the Special Treatment Program, which adds first-load strategy, broker-readiness guidance, rate education, compliance guidance, and insurance setup support during the first months on the road.",
+    },
+    {
+      q: "Do I have to take every load you find?",
+      a: "No. You approve every load before it is booked, and every booked load is confirmed in writing with a rate confirmation. You stay in control of your truck, your lanes, and your schedule.",
+    },
+    {
+      q: "Who pays LogiBell, and how?",
+      a: "Only you, the carrier we work for. Our fee is a percentage of each load we dispatch, set in a written dispatch agreement before any work begins. LogiBell never takes payment from brokers or shippers.",
+    },
+    {
+      q: "What do I need to get started?",
+      a: "Your active MC authority (or a lease-on plan), a W-9, your certificate of insurance, and your factoring details if you use factoring. We review the dispatch agreement with you, then start working your lanes.",
     },
     {
       q: "How does LogiGuard work?",

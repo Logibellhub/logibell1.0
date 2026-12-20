@@ -119,9 +119,9 @@
                 <span style={{ width: 56, height: 56, borderRadius: "50%", background: "var(--navy-800)", display: "flex", alignItems: "center", justifyContent: "center", flex: "none" }}><Icon name="users" size={26} color="var(--gold-500)" /></span>
                 <div>
                   <div style={{ marginBottom: 8 }}><Badge tone="goldsoft" uppercase>Referral Program</Badge></div>
-                  <h2 className="lb-title-lg" style={{ marginBottom: 8 }}>Refer a carrier, get rewarded.</h2>
+                  <h2 className="lb-title-lg" style={{ marginBottom: 8 }}>Refer a carrier, earn $200.</h2>
                   <p style={{ fontFamily: "var(--font-sans)", fontSize: 15.5, lineHeight: 1.6, color: "var(--text-body)", margin: 0 }}>
-                    Know another carrier who could use LogiBell? Refer them — when they come on board, you're rewarded for the connection. Ask us how it works.
+                    Know another carrier who could use LogiBell? Refer them. When they complete their first month of dispatch with us, we'll send you a $200 thank-you. Ask us how it works.
                   </p>
                 </div>
               </div>
@@ -186,7 +186,7 @@
                       <Input label="Email" name="email" type="email" placeholder="you@company.com" error={errors.email} value={form.email} onChange={set("email")} />
                     </div>
                     <div style={{ marginBottom: 16 }}>
-                      <Input label="MC number (if active)" name="mc" placeholder="MC-000000" hint="New authority? Leave blank — we support early-stage carriers too." value={form.mc} onChange={set("mc")} />
+                      <Input label="MC number (if active)" name="mc" placeholder="MC-000000" hint="Don't have it handy? Leave it blank." value={form.mc} onChange={set("mc")} />
                     </div>
                     <div style={{ marginBottom: 24 }}>
                       <Input label="Tell us about your operation" name="notes" multiline rows={4} placeholder="Lanes you prefer, current setup, what you need help with…" value={form.notes} onChange={set("notes")} />
