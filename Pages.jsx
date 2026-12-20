@@ -30,7 +30,7 @@
             <Badge tone="goldsoft" uppercase>Special Treatment Program — Newer Authorities</Badge>
             <h3 className="lb-display-sm" style={{ margin: "16px 0 10px" }}>Authority age isn't the barrier here.</h3>
             <p style={{ fontFamily: "var(--font-sans)", fontSize: 16, lineHeight: 1.6, color: "var(--text-body)", margin: 0 }}>
-              A clear roadmap that channels a young authority to the right sources — the same dispatch service, with extra effort and our established broker relationships working behind you through the first stretch.
+              A clear plan for a young authority's first loads: the same dispatch service, with extra effort and our broker contacts working behind you through the first stretch.
             </p>
           </div>
           <Button variant="primary" size="lg" iconRight={<Icon name="arrow-right" size={17} />} onClick={() => navigate("authority")}>Learn about the program</Button>
@@ -56,7 +56,7 @@
       desc: "We keep your truck moving by sourcing loads matched to your equipment, communicating directly with brokers on your behalf, and supporting rate discussions during booking. Every load we book is confirmed in writing before you roll.",
       cta: { label: "Get started with dispatch", page: "contact", anchor: "onboard" },
       left: ["Load sourcing & lane matching", "Broker communication on your behalf", "Rate-discussion support during booking", "Access to off-board opportunities"],
-      right: ["Established broker relationships behind you", "Lane planning and market guidance", "Check calls and in-transit coordination", "New-authority onboarding support"],
+      right: ["Broker communication handled for you", "Lane planning and market guidance", "Check calls and in-transit coordination", "New-authority onboarding support"],
     },
     {
       anchor: "operations", tag: "B", icon: "clipboard-check", step: "After the load",
@@ -211,7 +211,7 @@
             <div>
               <h3 style={{ fontFamily: "var(--font-display)", fontSize: 19, fontWeight: 600, color: "#fff", margin: "0 0 6px" }}>Determining your cost</h3>
               <p style={{ fontFamily: "var(--font-sans)", fontSize: 14.5, lineHeight: 1.6, color: "var(--on-navy-soft)", margin: 0 }}>
-                A flat dispatch fee — <span style={{ fontFamily: "var(--font-mono)", color: "var(--gold-500)" }}>Semi 6%</span>, <span style={{ fontFamily: "var(--font-mono)", color: "var(--gold-500)" }}>Box/Hotshot 6–8%</span> — confirmed at onboarding, with no setup fees and no monthly minimums.
+                A published dispatch fee — <span style={{ fontFamily: "var(--font-mono)", color: "var(--gold-500)" }}>Semi 6%</span>, <span style={{ fontFamily: "var(--font-mono)", color: "var(--gold-500)" }}>Box/Hotshot/Sprinter 6–8%</span> — confirmed at onboarding, with no setup fees and no monthly minimums.
               </p>
             </div>
           </div>
@@ -250,7 +250,7 @@
       <div>
         <PageHero
           eyebrow="Who We Are"
-          title="A team of logistics professionals behind your authority."
+          title="Experienced logistics professionals behind your authority."
         />
         <WhoWeAre embedded />
         <Section bg="var(--surface-soft)">
@@ -280,7 +280,7 @@
      banner; the honesty line lives low-key near the bottom. */
   function NewAuthorityPage({ navigate }) {
     const how = [
-      ["handshake", "Brokers already know LogiBell", "Established broker relationships let us direct capacity to loads — your authority's age isn't the deciding factor in the conversation."],
+      ["handshake", "Your authority, presented well", "We prepare your setup packet and speak for your authority professionally, so brokers see an organized, ready carrier."],
       ["rocket", "More effort, same service", "It's the same dispatch service, with extra effort and stronger connections applied while your authority is young."],
       ["calendar-clock", "Through the first months", "Structured for the hardest stretch — your first months on the road — so the business keeps running while the authority gains age."],
     ];
@@ -294,7 +294,7 @@
           <div style={{ maxWidth: 720, marginBottom: 8 }}>
             <p className="lb-display-sm" style={{ color: "var(--text-heading)", lineHeight: 1.35, marginBottom: 18 }}>Built for the hardest stretch — the first one.</p>
             <p style={{ fontFamily: "var(--font-sans)", fontSize: 17.5, lineHeight: 1.65, color: "var(--text-body)" }}>
-              Most brokers won't touch a new MC. We design a clear roadmap that channels you to the right sources, so a young authority isn't a reason to be turned away. It's the same dispatch service — with extra effort and our established broker relationships working behind you — built to keep your business moving through the hardest stretch, the first one, while your authority gains age.
+              A newer MC takes extra work to get established with brokers. We build a clear plan for your first loads, so a young authority isn't a reason to stand still. It's the same dispatch service, with extra effort and our broker contacts working behind you, built to keep your business moving through the hardest stretch, the first one, while your authority gains age.
             </p>
           </div>
         </Section>
@@ -359,7 +359,7 @@
       {
         icon: "shield-check", tag: "Free quote", title: "Insurance",
         short: "A free, no-obligation quote through vetted insurance partners — built around your equipment, history, state, and coverage needs.",
-        body: "Through our vetted insurance partners, we can arrange a free, no-obligation quote built around your equipment, history, state, and coverage needs. We're confident the options we bring you will be competitive — and there's no cost to find out where you stand.",
+        body: "Through our vetted insurance partners, we can arrange a free, no-obligation quote built around your equipment, history, state, and coverage needs. We'll show you what's available, and there's no cost to find out where you stand.",
         note: "The quote is free and the choice stays yours — you deal directly with the provider.",
       },
       {

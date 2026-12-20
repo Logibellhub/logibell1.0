@@ -77,21 +77,23 @@
     return (
       <LegalLayout
         title="Terms of Service"
-        updated="June 15, 2026"
+        updated="December 20, 2026"
         intro="These terms govern your use of the LogiBell website and services."
         sections={[
           { h: "Agreement to these terms", p: ["By using the LogiBell website or services, you agree to these terms. If you do not agree, please do not use them. These terms form an agreement between you (the carrier or visitor) and LogiBell LLC, referred to here as LogiBell."] },
           { h: "Our services", p: [
             "LogiBell provides carrier-focused operations support, starting with dispatch — load sourcing, broker communication, paperwork coordination, and access to vetted partners.",
-            "LogiBell is not a freight broker, does not hold your operating authority, and does not operate as the carrier. You remain the motor carrier of record, responsible for your authority, your equipment, and the loads you accept.",
+            "LogiBell acts as the carrier's dispatch service, under a written dispatch agreement with each carrier we serve. We work on your behalf only, arrange loads through brokers for your truck, and do not arrange freight as a broker. LogiBell does not hold your operating authority and does not operate as the carrier. You remain the motor carrier of record, responsible for your authority, your equipment, and the loads you accept.",
+            "You approve every load before it is booked. We do not move a load you accepted to another carrier.",
           ] },
           { h: "Fees & payment", p: [
-            "Dispatch is charged as a flat dispatch fee, published openly: Semi 6%; Box, Hotshot, and Sprinter 6–8%; with no setup fees and no monthly minimums. Carriers with added compliance or record challenges (Conditional Carriers) are quoted a custom flat rate after a review.",
-            "Your exact rate is confirmed at onboarding before any work begins. Fees are billed for the loads we dispatch, as described at onboarding.",
+            "Dispatch is charged as a percentage of each load we dispatch, published openly: Semi 6%; Box, Hotshot, and Sprinter 6–8%; with no setup fees and no monthly minimums. Carriers with added compliance or record challenges (Conditional Carriers) are quoted a custom rate after a review.",
+            "Your exact rate is confirmed in your dispatch agreement before any work begins. The carrier pays LogiBell directly, as set out in that agreement. We never take payment from brokers or shippers.",
           ] },
           { h: "Ending the relationship", p: ["Either party may end the working relationship. Fees for dispatch and services already provided remain payable. Any specific notice period will be confirmed at onboarding."] },
           { h: "No guarantees", p: ["LogiBell does not guarantee loads, broker acceptance, specific rates, savings, or outcomes. Our support is structured to back your operation, but results depend on your operation, your lanes, and market conditions."] },
           { h: "Your responsibilities", p: ["You are responsible for maintaining valid operating authority and required insurance, providing accurate information, complying with FMCSA, DOT, and other applicable laws, maintaining your equipment, and using qualified drivers. You decide which loads to accept or decline and are responsible for safe, lawful operation."] },
+          { h: "Referral program", p: ["When a carrier you refer completes its first month of dispatch with LogiBell, we send you a $200 thank-you. One reward per new carrier. We may change or end the program at any time; referrals made before a change keep the terms in place when they were made."] },
           { h: "Partner access & referrals", p: ["Connections to insurance, lease-on, factoring, or compliance partners are access and referral relationships that may open up as our relationship develops. Partners are independent, operate under their own agreements, and are responsible for their own services. LogiBell does not control or guarantee partner outcomes."] },
           { h: "LogiGuard verification", p: ["LogiGuard works to confirm brokers, partners, and vendors and to reduce your exposure to fraud. It is not a guarantee against every bad actor, and final booking decisions remain yours."] },
           { h: "Website & content", p: ["The LogiBell name, logo, site content, and design are owned by LogiBell and may not be copied or reused without permission. You receive a limited right to use the site for its intended purpose."] },

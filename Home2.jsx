@@ -56,11 +56,11 @@
             {!embedded ? (
               <React.Fragment>
                 <Eyebrow>Who We Are</Eyebrow>
-                <h2 className="lb-display-md" style={{ marginBottom: 20 }}>A team of logistics professionals behind your authority.</h2>
+                <h2 className="lb-display-md" style={{ marginBottom: 20 }}>Experienced logistics professionals behind your authority.</h2>
               </React.Fragment>
             ) : null}
             <p style={{ fontFamily: "var(--font-sans)", fontSize: 16.5, lineHeight: 1.65, color: "var(--text-body)", marginBottom: 16 }}>
-              Behind the LogiBell name is a team of logistics professionals focused on one thing: carriers. We put real industry experience into the work behind the wheel — sourcing loads, dealing with brokers, keeping paperwork moving, and sorting out problems when they come up — so your authority is represented by people who know the business, whatever size you run.
+              LogiBell is built by logistics professionals with hands-on experience in dispatch, fleet operations, and carrier management. We put that experience into the work behind the wheel — sourcing loads, dealing with brokers, keeping paperwork moving, and sorting out problems when they come up — so your authority is represented by people who know the business, whatever size you run.
             </p>
             <p style={{ fontFamily: "var(--font-sans)", fontSize: 16.5, lineHeight: 1.65, color: "var(--text-body)" }}>
               Our goal is simple: improve the way your operation runs today and bring real value to the carriers — and the industry — we work in. High-level service, backed by pricing you can see before you call.
@@ -101,7 +101,7 @@
             <Badge tone="goldsoft" uppercase>Special Treatment Program — Newer Authorities</Badge>
             <h2 className="lb-display-lg" style={{ margin: "18px 0 18px" }}>Authority age<br /><span style={{ color: "var(--navy-700)" }}>isn't the barrier here.</span></h2>
             <p style={{ fontFamily: "var(--font-sans)", fontSize: 16.5, lineHeight: 1.65, color: "var(--text-body)", maxWidth: 480 }}>
-              Most brokers won't touch a new MC. We design a clear roadmap that channels you to the right sources — the same dispatch service, with extra effort and our established broker relationships working behind you while your authority gains age.
+              A newer MC takes extra work to get established with brokers. We build a clear plan for your first loads and put the same dispatch service, with extra effort and our broker contacts, behind you while your authority gains age.
             </p>
             <div style={{ marginTop: 26 }}>
               <Button variant="primary" size="md" iconRight={<Icon name="arrow-right" size={16} />} onClick={() => go("authority")}>The Special Treatment Program</Button>
@@ -130,8 +130,8 @@
   function PricingBand({ navigate }) {
     const go = navigate || window.__lbnav || (() => {});
     const tiers = [
-      { name: "Semi trucks", rate: "6%", unit: "flat dispatch fee", desc: "Dry van, reefer, flatbed, power only — one flat dispatch fee." },
-      { name: "Box / Hotshot / Sprinter", rate: "6–8%", unit: "flat dispatch fee", desc: "Based on equipment and service needs. Your exact rate is confirmed at onboarding — not after." },
+      { name: "Semi trucks", rate: "6%", unit: "dispatch fee per load", desc: "Dry van, reefer, flatbed, power only — one simple percentage." },
+      { name: "Box / Hotshot / Sprinter", rate: "6–8%", unit: "dispatch fee per load", desc: "Based on equipment and service needs. Your exact rate is confirmed at onboarding — not after." },
       { name: "Trusted Partner", rate: "Lower", unit: "than standard", desc: "A higher tier every carrier can grow into — earned through the relationship, never purchased at signup.", dark: true, badge: "Higher tier" },
     ];
     return (
@@ -162,7 +162,7 @@
           ))}
         </div>
         <div style={{ display: "flex", gap: 22, flexWrap: "wrap", marginTop: 26 }}>
-          {[["circle-check", "No setup fees"], ["circle-check", "No monthly minimums"], ["gift", "Free first ELD cycle or week"]].map(([ic, t], i) => (
+          {[["circle-check", "No setup fees"], ["circle-check", "No monthly minimums"], ["gift", "Ask about our first-week offer"]].map(([ic, t], i) => (
             <span key={i} style={{ display: "inline-flex", alignItems: "center", gap: 8, fontFamily: "var(--font-sans)", fontSize: 14.5, fontWeight: 500, color: "var(--text-strong)" }}>
               <Icon name={ic} size={17} color="var(--success)" /> {t}
             </span>

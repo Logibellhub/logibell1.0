@@ -52,10 +52,10 @@
             </div>
             <h1 className="lb-display-lg" style={{ marginBottom: 18 }}>The cost is clear before you call.</h1>
             <p style={{ fontFamily: "var(--font-sans)", fontSize: 17, lineHeight: 1.6, color: "var(--text-body)", maxWidth: 620, margin: "0 auto" }}>
-              Our pricing is published because carriers should understand the cost of service before investing time in a conversation. These figures are the flat dispatch fee — operational support, representation, and partner access come with the relationship.
+              Our pricing is published because carriers should understand the cost of service before investing time in a conversation. These figures are the dispatch fee, a percentage of each load we book for you. Operational support, representation, and partner access come with the relationship.
             </p>
             <div style={{ display: "flex", gap: 22, justifyContent: "center", marginTop: 24, flexWrap: "wrap" }}>
-              {[["circle-check", "No setup fees"], ["circle-check", "No monthly minimums"], ["gift", "Free first ELD cycle or week"]].map(([ic, t], i) => (
+              {[["circle-check", "No setup fees"], ["circle-check", "No monthly minimums"], ["gift", "Ask about our first-week offer"]].map(([ic, t], i) => (
                 <span key={i} style={{ display: "inline-flex", alignItems: "center", gap: 8, fontFamily: "var(--font-sans)", fontSize: 14.5, fontWeight: 500, color: "var(--text-strong)" }}>
                   <Icon name={ic} size={17} color="var(--success)" /> {t}
                 </span>
@@ -69,11 +69,11 @@
           <div className="lb-wrap">
             <div className="lb-3col" style={{ display: "grid", gridTemplateColumns: "repeat(3, 1fr)", gap: "clamp(20px, 3vw, 32px)", alignItems: "stretch" }}>
               <FlipCard className="lb-flip-lift lb-flip-reserve" frontHint="Cost example" backHint="Back" label="Semi Trucks — flip for a worked example"
-                front={<PricingCard name="Semi Trucks" rate="6%" badge="Most carriers" description="Dry van, reefer, flatbed, power only — one flat dispatch fee." features={["No setup fees", "No monthly minimums", "Broker communication handled for you", "Rate confirmations & paperwork coordinated", "Free first ELD cycle or week"]} onCta={() => navigate("contact", "onboard")} />}
-                back={<ExampleBack title="On a $2,000 load at 6%" rows={[["Load pays", "$2,000"], ["Dispatch fee (6%)", "− $120"]]} emphasis={["You keep", "$1,880"]} note="Round numbers, for illustration. Your flat rate is confirmed at onboarding — published, with no setup fees." ctaLabel="Ring the LogiBell" onCta={() => navigate("contact", "onboard")} />}
+                front={<PricingCard name="Semi Trucks" rate="6%" rateUnit="dispatch fee per load" badge="Most carriers" description="Dry van, reefer, flatbed, power only — one simple percentage." features={["No setup fees", "No monthly minimums", "Broker communication handled for you", "Rate confirmations & paperwork coordinated", "You approve every load before it is booked"]} onCta={() => navigate("contact", "onboard")} />}
+                back={<ExampleBack title="On a $2,000 load at 6%" rows={[["Load pays", "$2,000"], ["Dispatch fee (6%)", "− $120"]]} emphasis={["You keep", "$1,880"]} note="Round numbers, for illustration. Your rate is confirmed at onboarding, with no setup fees." ctaLabel="Ring the LogiBell" onCta={() => navigate("contact", "onboard")} />}
               />
               <FlipCard className="lb-flip-lift lb-flip-reserve" frontHint="Cost example" backHint="Back" label="Box, Hotshot, Sprinter — flip for a worked example"
-                front={<PricingCard name="Box / Hotshot / Sprinter" rate="6–8%" description="Based on equipment and service needs. You're told exactly where your rate lands at onboarding — not after." features={["No setup fees", "No monthly minimums", "More frequent dispatching & coordination", "Back-office support alongside the load", "After-hours communication when needed"]} onCta={() => navigate("contact", "onboard")} />}
+                front={<PricingCard name="Box / Hotshot / Sprinter" rate="6–8%" rateUnit="dispatch fee per load" description="Based on equipment and service needs. You're told exactly where your rate lands at onboarding — not after." features={["No setup fees", "No monthly minimums", "More frequent dispatching & coordination", "Back-office support alongside the load", "After-hours communication when needed"]} onCta={() => navigate("contact", "onboard")} />}
                 back={<ExampleBack title="On a $1,000 load at 7%" rows={[["Load pays", "$1,000"], ["Dispatch fee (7%, mid-range)", "− $70"]]} emphasis={["You keep", "$930"]} note="Example uses the middle of the 6–8% range. You're told exactly where your rate lands at onboarding — not after." ctaLabel="Ring the LogiBell" onCta={() => navigate("contact", "onboard")} />}
               />
               <FlipCard className="lb-flip-lift lb-flip-reserve" frontDark backDark frontHint="Cost example" backHint="Back" label="Trusted Partner — flip for how the rate compares"
